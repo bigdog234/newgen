@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Unblocked Games</title>
+  
+  <!-- ===============================
+       EASY SETTINGS (EDIT HERE)
+  ================================ -->
+  <script>
+    const SITE_TITLE = "Unblocked Games Hub";  // Change website name here
+    const BUTTON_TEXT = "Add Game Here";       // Change button text here
+  </script>
+
+  <style>
+    /* ===============================
+       EASY STYLE EDITING
+    ================================ */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+      background: #1f1f1f;
+    }
+
+    .container {
+      margin-top: 100px;
+    }
+
+    button {
+      padding: 15px 40px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #00c3ff;
+      color: black;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0099cc;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header id="title"></header>
+
+  <div class="container">
+    <!-- ===============================
+         MAIN BUTTON (EDIT ACTION HERE)
+    ================================ -->
+    <button onclick="buttonClick()" id="mainButton"></button>
+  </div>
+
+  <script>
+    // Automatically sets title and button text
+    document.getElementById("title").innerText = SITE_TITLE;
+    document.getElementById("mainButton").innerText = BUTTON_TEXT;
+
+    // ===============================
+    // BUTTON FUNCTION (EDIT WHAT IT DOES HERE)
+    // ===============================
+    function buttonClick() {
+      alert("You can add your game link here!");
+      
+      // Example:
+      // window.location.href = "game-link.html";
+    }
+  </script>
+
+</body>
+</html>
